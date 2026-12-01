@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0912-sort-an-array) |
 | [0931-minimum-falling-path-sum](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0931-minimum-falling-path-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1037-valid-boomerang](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1049-last-stone-weight-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1049-last-stone-weight-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1331-rank-transform-of-an-array) |
@@ -607,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0866-prime-palindrome](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0866-prime-palindrome) |
+| [1037-valid-boomerang](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1037-valid-boomerang) |
 | [1486-xor-operation-in-an-array](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1512-number-of-good-pairs) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -670,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [1037-valid-boomerang](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1037-valid-boomerang) |
 | [3899-angles-of-a-triangle](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3899-angles-of-a-triangle) |
 ## Knapsack Problem
 |  |
