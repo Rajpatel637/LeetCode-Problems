@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -490,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3921-score-validator](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3941-password-strength) |
+| [3983-subsequence-after-one-replacement](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
