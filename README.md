@@ -520,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3931-check-adjacent-digit-differences](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3983-subsequence-after-one-replacement) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Trie
 |  |
 | ------- |
