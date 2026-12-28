@@ -344,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3921-score-validator](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4023-elevator-requests-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4023-elevator-requests-ii) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 ## Stack
@@ -767,6 +768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3862-find-the-smallest-balanced-index](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3862-find-the-smallest-balanced-index) |
 | [3903-smallest-stable-index-i](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Ordered Set
 |  |
 | ------- |
