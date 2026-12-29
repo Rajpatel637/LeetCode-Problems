@@ -637,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0322-coin-change) |
+| [0343-integer-break](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0435-non-overlapping-intervals) |
@@ -728,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0319-bulb-switcher) |
+| [0343-integer-break](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
