@@ -723,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0171-excel-sheet-column-number) |
 | [0258-add-digits](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0441-arranging-coins) |
@@ -931,5 +932,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0319-bulb-switcher) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
