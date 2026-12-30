@@ -358,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4023-elevator-requests-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4023-elevator-requests-ii) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
+| [4103-remove-elements-by-type-and-color](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4103-remove-elements-by-type-and-color) |
 ## Stack
 |  |
 | ------- |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
+| [4103-remove-elements-by-type-and-color](https://github.com/Rajpatel637/LeetCode-Problems/tree/master/4103-remove-elements-by-type-and-color) |
 ## Monotonic Stack
 |  |
 | ------- |
