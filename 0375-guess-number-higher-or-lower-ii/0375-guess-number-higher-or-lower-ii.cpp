@@ -18,7 +18,24 @@ private:
 
 public:
     int getMoneyAmount(int n) {
-        vector<vector<int>> dp(n+1,vector<int>(n+1,-1));
-        return solve(1,n,dp);
+        vector<vector<int>> dp(n+2,vector<int>(n+2,0));
+        // return solve(1,n,dp);
+
+        for(int i = n;i >= 1;i--){
+            for(int j = i+1; j <= n;j++){
+                int ans = INT_MAX;
+                for(int k = i; k <= j;k++){
+                    int left = dp[i][k-1];
+                    int right = dp[k+1][j];
+
+                    ans = min(ans,k+max(left,right));
+                }
+                dp[i][j] = ans;
+            }
+        }
+
+        return dp[1][n];
+
+
     }
 };
